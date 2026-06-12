@@ -1,0 +1,4 @@
+core Container => beans
+GAV==> groupId  artifactId version(option)
+Spring Boot DevTools ==> restart your application when code is update -> add this in pom file
+//    mvn spring-boot:run     -> to run from terminal
